@@ -1,5 +1,5 @@
 "use strict";
-const name = "Міша";
-const age = 25;
+const myName = "Міша";
+const myAge = 25;
 const isStudent = true;
-console.log(`Ім'я: ${name}, Вік: ${age}, Студент: ${isStudent}`);
+console.log(`Ім'я: ${myName}, Вік: ${myAge}, Студент: ${isStudent}`);
